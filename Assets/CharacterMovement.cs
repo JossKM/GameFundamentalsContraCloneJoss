@@ -1,52 +1,56 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
+using UnityEngine.TerrainUtils;
 
+//We want this to be a kind of Pawn class, that can be controlled by different Controllers, Player or AI
 public class CharacterMovement : MonoBehaviour
 {
     public Rigidbody2D rb;
     public float moveSpeed = 6;
     public float jumpSpeed = 10;
     public bool isGrounded = false;
-    // These variables are to hold the Action references
-    InputAction moveAction;
-    InputAction jumpAction;
+    public Vector2 moveInput;
+    public bool jumpRequested = false;
+    public Transform groundCheck;
+    int terrainMask;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>(); // Method to find the Rigidbody2D component attached to the GameObject
-        // Find the references to the "Move" and "Jump" actions
-        moveAction = InputSystem.actions.FindAction("Move");
-        jumpAction = InputSystem.actions.FindAction("Jump");
+        terrainMask = LayerMask.GetMask("Terrain");
     }
 
     void Update() // Each frame e.g. 60 Hz
     {
+        //Look for ground below us
+        Vector2 groundCheckPos = (Vector2)groundCheck.position;
+        Collider2D groundUnderneath = Physics2D.OverlapCircle(groundCheckPos, 0.2f, terrainMask);
+        isGrounded = groundUnderneath != null;
+
         // Read the "Move" action value, which is a 2D vector
-        Vector2 moveValue = moveAction.ReadValue<Vector2>();
+        rb.linearVelocityX = moveInput.x * moveSpeed;
 
-        rb.linearVelocityX = moveValue.x * moveSpeed;
-
-        if (jumpAction.IsPressed())
+        if(jumpRequested)
         {
-            Debug.Log("IsPressed");
+            Jump();
         }
-        //JumpPressed AND IsGrounded
-        //if (boolean expression) {CONTENTS} will execute statements following if the bool expression evaluates to true
-        if (jumpAction.WasPressedThisFrame() && isGrounded)
+    }
+
+    public void Jump()
+    {
+        if(isGrounded)
         {
             rb.linearVelocityY = jumpSpeed;
-           // isGrounded = false;
-            Debug.Log("WasPressedThisFrame");
+            jumpRequested = false;
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        isGrounded = true;
-    }
+    //private void OnCollisionEnter2D(Collision2D collision)
+    //{
+    //    isGrounded = true;
+    //}
 
-    private void OnCollisionExit2D(Collision2D collision)
-    {
-        isGrounded = false;
-    }
+    //private void OnCollisionExit2D(Collision2D collision)
+    //{
+    //    isGrounded = false;
+    //}
 }
