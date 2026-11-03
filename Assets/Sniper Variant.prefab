@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sniper Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.24
@@ -118,12 +122,20 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5246341932619649099, guid: 78dbeb836fa320f4aa829fed0202be25, type: 3}
+      propertyPath: prefabToSpawn
+      value: 
+      objectReference: {fileID: 6503449481398230112, guid: 0288fd77537294e4fbe423b6e9c7239a, type: 3}
+    - target: {fileID: 5246341932619649099, guid: 78dbeb836fa320f4aa829fed0202be25, type: 3}
       propertyPath: spawnIntervalSeconds
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5853845243325206635, guid: 78dbeb836fa320f4aa829fed0202be25, type: 3}
       propertyPath: m_Name
       value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 5853845243325206635, guid: 78dbeb836fa320f4aa829fed0202be25, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

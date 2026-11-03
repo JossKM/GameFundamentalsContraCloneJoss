@@ -3,28 +3,37 @@ using UnityEngine;
 public class AIRunnerController : MonoBehaviour
 {
     public CharacterMovement movement;
-
-   // float timer = 2;
+    int terrainLayerMask;
+    public float lookaheadDistance = 0.5f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         movement = GetComponent<CharacterMovement>();
         movement.moveInput = Vector2.left;
+        terrainLayerMask = LayerMask.GetMask("Terrain");
     }
 
     // Update is called once per frame
     void Update()
     {
-        //If obstacleAhead
+        //If obstacleAhead then flip
+
+        //CapsuleCast ahead of us to check for a wall
+        RaycastHit2D rayCollision = Physics2D.CapsuleCast(
+            transform.position,
+            new Vector2(0.8f, 1.3f),
+            CapsuleDirection2D.Vertical,
+            0,
+            movement.moveInput,
+            lookaheadDistance,
+            terrainLayerMask
+            );
+
+        bool obstacleAhead = rayCollision.collider != null;
+        if( obstacleAhead )
+        {
             movement.moveInput *= -1;
-
-
-      //  timer -= Time.deltaTime;
-
-      //  if(timer < 0)
-      //  {
-          //  timer = 2;
-       // }
+        }
     }
 }

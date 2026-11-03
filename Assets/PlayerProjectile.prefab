@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 5328295242415020589}
   - component: {fileID: 106894706638816762}
   - component: {fileID: 1452588719831610462}
-  m_Layer: 0
-  m_Name: Bullet
+  m_Layer: 8
+  m_Name: PlayerProjectile
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -169,3 +169,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21a6081fb86aeec4a8609212bc1c34fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  speed: 20
