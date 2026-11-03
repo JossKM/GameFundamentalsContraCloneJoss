@@ -32,7 +32,7 @@ public class PlayerCharacterControls : MonoBehaviour
         movement.moveInput = moveAimValue;
         if (jumpAction.WasPressedThisFrame())
         {
-            movement.isJumpRequested = true;
+            movement.Jump();
         }
     }
 }

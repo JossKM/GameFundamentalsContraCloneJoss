@@ -291,9 +291,16 @@ MonoBehaviour:
   isGrounded: 0
   moveInput: {x: 0, y: 0}
   isJumpRequested: 0
+  groundCheck: {fileID: 4835654001567854494}
+  terrainLayerMask: 0
 --- !u!4 &2945944054442122234 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4835654001567854494 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5585440567327205350, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
 --- !u!50 &8246125549714744768 stripped

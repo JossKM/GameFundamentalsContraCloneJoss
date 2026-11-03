@@ -8,9 +8,12 @@ public class CharacterMovement : MonoBehaviour
     public bool isGrounded = false;
     public Vector2 moveInput;
     public bool isJumpRequested = false;
+    public Transform groundCheck;
+    public int terrainLayerMask;
 
     private void Start()
     {
+        terrainLayerMask = LayerMask.GetMask("Terrain");
         rb = GetComponent<Rigidbody2D>(); // Method to find the Rigidbody2D component attached to the GameObject
     }
 
@@ -22,6 +25,14 @@ public class CharacterMovement : MonoBehaviour
         {
             Jump();
         }
+
+        //If no ground ahead, then jump
+        Collider2D groundCollision = Physics2D.OverlapCircle(
+            (Vector2)groundCheck.position,
+            0.2f,
+            terrainLayerMask
+            );
+        isGrounded = groundCollision != null;
     }
 
     public void Jump()

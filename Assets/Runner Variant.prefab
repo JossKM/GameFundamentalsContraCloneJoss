@@ -71,6 +71,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 7379915961190024443}
   m_SourcePrefab: {fileID: 100100000, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+--- !u!4 &3443393050762511992 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5585440567327205350, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 7082503215042240926}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &7219827112812474831 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
@@ -94,6 +99,8 @@ MonoBehaviour:
   isGrounded: 0
   moveInput: {x: 1, y: 0}
   isJumpRequested: 0
+  groundCheck: {fileID: 3443393050762511992}
+  terrainLayerMask: 0
 --- !u!114 &7379915961190024443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -107,3 +114,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   movement: {fileID: 0}
+  lookaheadDistance: 0.5
+  groundCheck: {fileID: 3443393050762511992}

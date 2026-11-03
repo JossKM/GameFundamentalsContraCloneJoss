@@ -5,6 +5,7 @@ public class AIRunnerController : MonoBehaviour
     public CharacterMovement movement;
     int terrainLayerMask;
     public float lookaheadDistance = 0.5f;
+    public Transform groundCheck;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,7 +19,6 @@ public class AIRunnerController : MonoBehaviour
     void Update()
     {
         //If obstacleAhead then flip
-
         //CapsuleCast ahead of us to check for a wall
         RaycastHit2D rayCollision = Physics2D.CapsuleCast(
             transform.position,
@@ -34,6 +34,19 @@ public class AIRunnerController : MonoBehaviour
         if( obstacleAhead )
         {
             movement.moveInput *= -1;
+        }
+
+        //If no ground ahead, then jump
+        Collider2D groundCollision = Physics2D.OverlapCircle(
+            (Vector2)groundCheck.position + movement.moveInput * lookaheadDistance, 
+            0.1f, 
+            terrainLayerMask
+            );
+        bool groundAhead = groundCollision != null;
+
+        if (!groundAhead)
+        {
+            movement.Jump();
         }
     }
 }
