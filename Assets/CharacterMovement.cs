@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class CharacterMovement : MonoBehaviour
 {
@@ -7,36 +6,31 @@ public class CharacterMovement : MonoBehaviour
     public float moveSpeed = 6;
     public float jumpSpeed = 10;
     public bool isGrounded = false;
-    // These variables are to hold the Action references
-    InputAction moveAction;
-    InputAction jumpAction;
+    public Vector2 moveInput;
+    public bool isJumpRequested = false;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>(); // Method to find the Rigidbody2D component attached to the GameObject
-        // Find the references to the "Move" and "Jump" actions
-        moveAction = InputSystem.actions.FindAction("Move");
-        jumpAction = InputSystem.actions.FindAction("Jump");
     }
 
     void Update() // Each frame e.g. 60 Hz
     {
-        // Read the "Move" action value, which is a 2D vector
-        Vector2 moveValue = moveAction.ReadValue<Vector2>();
+        rb.linearVelocityX = moveInput.x * moveSpeed;
 
-        rb.linearVelocityX = moveValue.x * moveSpeed;
-
-        if (jumpAction.IsPressed())
+        if(isJumpRequested)
         {
-            Debug.Log("IsPressed");
+            Jump();
         }
-        //JumpPressed AND IsGrounded
+    }
+
+    public void Jump()
+    {       
         //if (boolean expression) {CONTENTS} will execute statements following if the bool expression evaluates to true
-        if (jumpAction.WasPressedThisFrame() && isGrounded)
+        if (isGrounded)
         {
             rb.linearVelocityY = jumpSpeed;
-           // isGrounded = false;
-            Debug.Log("WasPressedThisFrame");
+            isJumpRequested = false;
         }
     }
 
