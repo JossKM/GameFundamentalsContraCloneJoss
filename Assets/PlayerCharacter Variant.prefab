@@ -315,6 +315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ce0ea81153abb6448f22d9df83ef125, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  camera: {fileID: 66241539656987815}
   gun: {fileID: 3466062467493472558}
   movement: {fileID: 0}
 --- !u!114 &7895591008600584569

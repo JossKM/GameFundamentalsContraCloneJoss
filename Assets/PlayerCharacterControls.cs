@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerCharacterControls : MonoBehaviour
 {
+    public Camera camera;
     public Spawner gun = null; // by default a null reference. 
     public CharacterMovement movement;
 
@@ -34,5 +35,15 @@ public class PlayerCharacterControls : MonoBehaviour
         {
             movement.Jump();
         }
+    }
+
+    public void GameOver()
+    {
+        //For losing the game
+
+        //Play animations for death etc.
+
+        //Detach camera from player
+        camera.transform.SetParent(null);
     }
 }
