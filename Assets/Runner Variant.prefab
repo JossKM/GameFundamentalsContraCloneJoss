@@ -56,6 +56,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7219827112812474831}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5305291957156684112, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -70,6 +98,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7379915961190024443}
+    - targetCorrespondingSourceObject: {fileID: 467215095949971537, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 569489028262155163}
   m_SourcePrefab: {fileID: 100100000, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
 --- !u!4 &3443393050762511992 stripped
 Transform:
@@ -116,3 +147,17 @@ MonoBehaviour:
   movement: {fileID: 0}
   lookaheadDistance: 0.5
   groundCheck: {fileID: 3443393050762511992}
+--- !u!114 &569489028262155163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7219827112812474831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0cea281ed2cf28498c13661cbb2734a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageOnContact
+  damage: 1
+  destroySelfOnDamage: 0
