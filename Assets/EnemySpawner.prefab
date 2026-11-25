@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2377141497945637309}
   - component: {fileID: 432632036890675959}
   - component: {fileID: 7392245389683651361}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: EnemySpawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47,7 +47,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd4d05ac36ae4cc4390d317d6bda7bbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  prefabToSpawn: {fileID: 5322601365226332605, guid: 6d0041b6a1aab944cbfcfbc81702be16, type: 3}
+  prefabToSpawn: {fileID: 7219827112812474831, guid: da77c87c493a8ee4abe27a13954d63f2, type: 3}
   secondsPassed: 20
   spawnIntervalSeconds: 20
   isSpawning: 0
@@ -100,7 +100,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3977494010357023003, guid: 2428ace09ea2d7f499e7a23229d1dbc0, type: 3}
+  m_Sprite: {fileID: 3345673634702219842, guid: 2428ace09ea2d7f499e7a23229d1dbc0, type: 3}
   m_Color: {r: 0.6075471, g: 0.34733352, b: 0.34733352, a: 0.45490196}
   m_FlipX: 0
   m_FlipY: 0
@@ -148,7 +148,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.5, y: 2}
+    oldSize: {x: 0.75, y: 1.5}
     newSize: {x: 0.26, y: 0.33}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

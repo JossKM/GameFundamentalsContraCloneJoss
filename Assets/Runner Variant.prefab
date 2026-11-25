@@ -160,4 +160,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageOnContact
   damage: 1
-  destroySelfOnDamage: 0
+  destroySelfOnDamage: 1
+  destroySelfOnContact: 0
+  spawnOnDamage: {fileID: 1604007844266485585, guid: 424e3c8136024e14eacb4686144c4d78, type: 3}
+  spawnOnContact: {fileID: 0}

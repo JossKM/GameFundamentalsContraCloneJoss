@@ -273,10 +273,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gun
       objectReference: {fileID: 0}
+    - target: {fileID: 5211518064562169382, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5211518064562169382, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: c92f7b9667b232742a37d99c0069bbbb, type: 3}
     - target: {fileID: 5305291957156684112, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5680448324383952220, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: cb46f6c277e3e07458ea4531fd7f6405, type: 3}
     - target: {fileID: 6579606770966071485, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: isSpawning
       value: 1
@@ -338,14 +350,26 @@ MonoBehaviour:
   isJumpRequested: 0
   groundCheck: {fileID: 4835654001567854494}
   terrainLayerMask: 0
+  jumpAudioSource: {fileID: 5101383460723863134}
+  runAudioSource: {fileID: 4633580096704447780}
 --- !u!4 &2945944054442122234 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
+--- !u!82 &4633580096704447780 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 5680448324383952220, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4835654001567854494 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5585440567327205350, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &5101383460723863134 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 5211518064562169382, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
 --- !u!212 &5132106616831895848 stripped
