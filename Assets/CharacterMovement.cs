@@ -14,18 +14,52 @@ public class CharacterMovement : MonoBehaviour
     //Audio
     public AudioSource jumpAudioSource;
     public AudioSource runAudioSource;
-    
+
+    //Animation
+    public SpriteRenderer spriteRenderer; //Set in Inspector
+    public Animator animator;
 
     private void Start()
     {
         terrainLayerMask = LayerMask.GetMask("Terrain");
         rb = GetComponent<Rigidbody2D>(); // Method to find the Rigidbody2D component attached to the GameObject
+        animator = GetComponent<Animator>();
     }
 
     void Update() // Each frame e.g. 60 Hz
     {
+        //Flip based on movement direction
+        if (moveInput.x < 0)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else if (moveInput.x > 0)
+        {
+            spriteRenderer.flipX = false;
+        }
+
+        //Animation based on movement
+        if(animator)
+        {
+            if(isGrounded)
+            {
+                if (moveInput.x != 0)
+                {
+                    animator.Play("Run");
+                }
+                else
+                {
+                    animator.Play("Idle");
+                }
+            } else
+            {
+                animator.Play("Jump");
+            }
+        }
+
+
         //Want footstep sound to play when..
-        if(moveInput.x != 0 && isGrounded) //1. When we are trying to run, AND on the ground, AND
+        if (moveInput.x != 0 && isGrounded) //1. When we are trying to run, AND on the ground, AND
         {
             if (runAudioSource) // 2. The AudioSource reference is not null
             {

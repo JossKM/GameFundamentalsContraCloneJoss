@@ -28,7 +28,7 @@ public class DamageOnContact : MonoBehaviour
             {
                 //Spawn prefab at our position 
                 GameObject justSpawned = Instantiate(spawnOnDamage, transform.position, Quaternion.identity);
-                Destroy(justSpawned, 0.2f);
+                Destroy(justSpawned, 8.0f);
             }
         } else // Not damageable
         {
@@ -40,7 +40,7 @@ public class DamageOnContact : MonoBehaviour
             if(spawnOnContact) // We hit a non-damageable
             {
                 GameObject justSpawned = Instantiate(spawnOnContact, transform.position, Quaternion.identity);
-                Destroy(justSpawned, 0.2f);
+                Destroy(justSpawned, 8.0f);
             }
         }
     }

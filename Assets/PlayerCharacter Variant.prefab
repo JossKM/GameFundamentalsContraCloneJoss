@@ -197,6 +197,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2942639947988459813, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Name
+      value: Sprite
+      objectReference: {fileID: 0}
     - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -205,10 +209,6 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 6
       objectReference: {fileID: 0}
-    - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
-      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 5132106616831895848}
     - target: {fileID: 3770666897123554494, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -273,6 +273,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gun
       objectReference: {fileID: 0}
+    - target: {fileID: 5075098585267040105, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075098585267040105, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: b7e4e42c1fbcf41488412e34bc75631d, type: 2}
     - target: {fileID: 5211518064562169382, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Volume
       value: 1
@@ -283,12 +291,20 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: c92f7b9667b232742a37d99c0069bbbb, type: 3}
     - target: {fileID: 5305291957156684112, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5680448324383952220, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: cb46f6c277e3e07458ea4531fd7f6405, type: 3}
+    - target: {fileID: 6080097237252094809, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_FlipX
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6080097237252094809, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4576321320613126037, guid: c7483b3ac242e2e4b810449a34d9bd4c, type: 3}
     - target: {fileID: 6579606770966071485, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
       propertyPath: isSpawning
       value: 1
@@ -352,6 +368,8 @@ MonoBehaviour:
   terrainLayerMask: 0
   jumpAudioSource: {fileID: 5101383460723863134}
   runAudioSource: {fileID: 4633580096704447780}
+  spriteRenderer: {fileID: 6555008030797427489}
+  animator: {fileID: 5257555014113568529}
 --- !u!4 &2945944054442122234 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2772759046804968322, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
@@ -372,9 +390,14 @@ AudioSource:
   m_CorrespondingSourceObject: {fileID: 5211518064562169382, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
---- !u!212 &5132106616831895848 stripped
+--- !u!95 &5257555014113568529 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5075098585267040105, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_PrefabInstance: {fileID: 1051811702963554424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &6555008030797427489 stripped
 SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 5305291957156684112, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
+  m_CorrespondingSourceObject: {fileID: 6080097237252094809, guid: 48ed9d1511d20ec4fbf359da6aeb2a24, type: 3}
   m_PrefabInstance: {fileID: 1051811702963554424}
   m_PrefabAsset: {fileID: 0}
 --- !u!50 &8246125549714744768 stripped
